@@ -10,6 +10,6 @@
  * is enabled on every table and public sign-ups are disabled.
  */
 window.MAA_CHEF_CONFIG = {
-  SUPABASE_URL: "YOUR_SUPABASE_PROJECT_URL",
-  SUPABASE_ANON_KEY: "YOUR_SUPABASE_ANON_KEY"
+  SUPABASE_URL: "https://hfjgokdokrfvbrxzjnzb.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_p26iU5gscIo0ITx3roqVww_W7WthQn8"
 };
